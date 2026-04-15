@@ -1,0 +1,6 @@
+{
+  "name": "Solidaritäts-Check",
+  "description": "Ein interaktiver Entscheidungsbaum zur Erkennung von Diskriminierung und zur Bereitstellung von Handlungsempfehlungen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
